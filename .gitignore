@@ -1,0 +1,11 @@
+# Task 2 data is not committed: see task2_regression/README.md
+/train.csv
+/hidden_test.csv
+*.docx
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
